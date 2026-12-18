@@ -1,0 +1,6 @@
+{
+  "name": "বিদ্যাপীঠ",
+  "description": "স্কুলের ভর্তি, ফি ও হিসাব, বায়োমেট্রিক শিক্ষক হাজিরা, শিক্ষার্থী হাজিরা ও থার্মাল রসিদ প্রিন্টিংসহ সম্পূর্ণ ডিজিটাল স্কুল ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
